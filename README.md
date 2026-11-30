@@ -101,6 +101,9 @@ Distributors sell all sorts of connectors. There is a special connector for almo
 - Target 3001! not open source, but free for small personal boards
 - Altium Designer, not free or open source
 - Orcad, not free or open source
+
+## <a name="tools"></a> Calculators & Online Tools
+- [IPC-2221 PCB Trace Width & Via Calculator](https://electronics-manufacturing-insights.com) - Browser-based IPC-2221 trace width, thermal via, and SAC305 reflow calculator with shareable URLs.
 - [TopoR](https://www.eremex.com/products/topor/) Free license for small boards of hobbyists, very funny curvy traces autorouter
 - [Wireviz](https://github.com/formatc1702/WireViz) Open source tool to visualize wire harnesses
 - [wavedrom](https://github.com/wavedrom/wavedrom) Open source tool to draw timing diagrams
