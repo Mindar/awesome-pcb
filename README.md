@@ -105,6 +105,7 @@ Distributors sell all sorts of connectors. There is a special connector for almo
 - [Wireviz](https://github.com/formatc1702/WireViz) Open source tool to visualize wire harnesses
 - [wavedrom](https://github.com/wavedrom/wavedrom) Open source tool to draw timing diagrams
 - [bitfield](https://github.com/wavedrom/bitfield) open source bit field/register diagram renderer
+- [Insertion Loss & Bandwidth Calculator](https://tovior.com/resources/insertion-loss-and-bandwidth-calculator/) free browser-based first-order estimator for high-speed PCB channel attenuation, dielectric/conductor loss, and Nyquist frequency planning
 
 
 ## <a name="guidelines"></a>PCB Design guidelines/recommendations
