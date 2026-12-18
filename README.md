@@ -101,6 +101,7 @@ Distributors sell all sorts of connectors. There is a special connector for almo
 - Target 3001! not open source, but free for small personal boards
 - Altium Designer, not free or open source
 - Orcad, not free or open source
+- [Knit](https://knitpcb.com/en/) AI-assisted PCB placement and routing in Altium Designer and Cadence Allegro. Windows only, closed source. One free trial account per company on request.
 - [TopoR](https://www.eremex.com/products/topor/) Free license for small boards of hobbyists, very funny curvy traces autorouter
 - [Wireviz](https://github.com/formatc1702/WireViz) Open source tool to visualize wire harnesses
 - [wavedrom](https://github.com/wavedrom/wavedrom) Open source tool to draw timing diagrams
