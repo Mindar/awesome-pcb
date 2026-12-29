@@ -91,7 +91,7 @@ Distributors sell all sorts of connectors. There is a special connector for almo
 - [Elecrow](https://www.elecrow.com/services.html)
 - [Seeed](https://www.seeedstudio.com/fusion.html)
 - [PCBWay](pcbway.com)
-
+- [BOM to CSV](https://bomtocsv.com/digikey-bom-upload-csv/) Browser-based electronics BOM cleaner and CSV formatter for DigiKey, Mouser, and JLCPCB uploads (Excel/CSV free locally; preserves leading zeros, checks ref-des ranges, flags DNP rows)
 
 ## <a name="software"></a>EDA Software
 - [KiCAD](http://kicad.org/) free and open source EDA software, had some pretty big updates and improvements recently
