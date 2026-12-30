@@ -105,6 +105,7 @@ Distributors sell all sorts of connectors. There is a special connector for almo
 - [Wireviz](https://github.com/formatc1702/WireViz) Open source tool to visualize wire harnesses
 - [wavedrom](https://github.com/wavedrom/wavedrom) Open source tool to draw timing diagrams
 - [bitfield](https://github.com/wavedrom/bitfield) open source bit field/register diagram renderer
+- [PCB Trace Calculator](https://pcbtracecalculator.com/) - Free online PCB trace width, copper thickness and resistance calculators with IPC tables and worked examples.
 
 
 ## <a name="guidelines"></a>PCB Design guidelines/recommendations
